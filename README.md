@@ -28,3 +28,11 @@ Los formularios preparan una solicitud y abren WhatsApp con los datos rellenados
 
 ## Importante
 El contenido de Freight Forwarder incorpora servicios indicados en el material comercial compartido. Las descripciones de Express y Warehouse se limitan a la información suministrada en la conversación y las referencias visuales; ampliar únicamente después de validar los datos operativos.
+
+
+## Actualización visual
+- Se integraron los archivos de marca proporcionados: `img/logo-eurasiam-worldwide.png`, `img/logo-eurasiam-freight-forwarder.png` y `img/logo-eurasiam-warehouse.png`. El logotipo del grupo se muestra sin reconstruir ni estirar.
+- Se añadieron la franja de servicios, propósito y visión de trabajo, tiendas internacionales en Express, beneficios y microinteracciones.
+- El formulario prepara la solicitud y abre WhatsApp al número principal configurado. No almacena datos en una base de datos.
+- Las fotografías editoriales se cargan desde URLs de Unsplash; para producción se recomienda reemplazarlas por fotografías corporativas propias/autorizadas dentro de `img/`.
+- El contenido de propósito y visión es una redacción propuesta basada en los pilares corporativos compartidos; validar el texto institucional antes de publicarlo.
