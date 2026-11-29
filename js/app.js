@@ -43,6 +43,28 @@
     window.setTimeout(() => greeting.classList.add("is-visible"), 900);
     window.setTimeout(() => greeting.remove(), 6500);
   }
+  const flyer = document.getElementById("shipping-flyer");
+  if (flyer && typeof flyer.showModal === "function") {
+    const seenKey = "eurasiam-shipping-flyer";
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem(seenKey) === "1";
+    } catch {
+      // Opening the page from a local file may disable browser storage.
+    }
+
+    if (!seen && !window.location.hash) {
+      flyer.addEventListener("click", event => {
+        if (event.target === flyer) flyer.close();
+      });
+      flyer.showModal();
+      try {
+        sessionStorage.setItem(seenKey, "1");
+      } catch {
+        // The promotion remains usable without storage.
+      }
+    }
+  }
   const toggle = document.querySelector(".menu-toggle");
   const navEl = document.querySelector(".main-nav");
   toggle?.addEventListener("click", () => { const open = toggle.getAttribute("aria-expanded") !== "true"; toggle.setAttribute("aria-expanded", String(open)); navEl?.classList.toggle("is-open", open); });
