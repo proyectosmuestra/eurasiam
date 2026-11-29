@@ -343,3 +343,117 @@
 .campaign-contact .hero-actions .btn-white:hover { background: #d3fce6; }
 .campaign-contact .campaign-content h2 { margin-bottom: 12px; }
 .campaign-contact .campaign-content p { margin-bottom: 20px; }
+
+/* Express welcome flyer */
+.shipping-flyer {
+  width: min(820px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 1px solid #8ef0ba60;
+  border-radius: 24px;
+  color: #fff;
+  background: #052d22;
+  box-shadow: 0 24px 100px #001a14a0;
+}
+.shipping-flyer::backdrop { background: #041b17b5; backdrop-filter: blur(4px); }
+.shipping-flyer[open] { animation: flyer-enter .28s ease-out both; }
+@keyframes flyer-enter {
+  from { opacity: 0; transform: translateY(10px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.shipping-flyer-layout {
+  position: relative;
+  isolation: isolate;
+  min-height: 382px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  grid-template-rows: 1fr auto;
+  grid-template-areas: "title art" "action art";
+  gap: 16px;
+  padding: clamp(25px, 5vw, 50px);
+}
+.shipping-flyer h2 {
+  grid-area: title;
+  align-self: end;
+  margin: 0;
+  font-size: clamp(2rem, 5.6vw, 3.5rem);
+  text-wrap: balance;
+}
+.shipping-flyer h2 em { display: block; color: #6df6ae; font-style: normal; }
+.shipping-flyer-action { grid-area: action; justify-self: start; margin-top: 5px; }
+.shipping-flyer-dismiss { position: absolute; top: 12px; right: 12px; z-index: 2; }
+.shipping-flyer-dismiss button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #ffffff80;
+  background: #052d22e8;
+  color: #fff;
+  font: 400 1.8rem/1 sans-serif;
+  cursor: pointer;
+}
+.shipping-flyer :focus-visible { outline-color: #77ffb9; }
+.shipping-flyer-art { grid-area: art; }
+.shipping-flyer-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  z-index: -2;
+}
+.shipping-flyer-layout::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #052d22 0%, #052d22ec 32%, #052d2266 58%, transparent 82%);
+}
+.shipping-flyer-brands { position: absolute; inset: 13% 8% 12% 52%; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.shipping-flyer-brands li {
+  --brand-tilt: -7deg;
+  --brand-delay: 0s;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 36px;
+  padding: 7px;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 5px 18px #05201748;
+  rotate: var(--brand-tilt);
+  animation: flyer-brand-drift 3.1s var(--brand-delay) ease-in-out infinite alternate;
+}
+.shipping-flyer-brands img { width: 100%; height: 21px; object-fit: contain; }
+.shipping-flyer-brands li:nth-child(1) { top: 0; left: 9%; }
+.shipping-flyer-brands li:nth-child(2) { top: 11%; right: 0; --brand-tilt: 7deg; --brand-delay: -.7s; }
+.shipping-flyer-brands li:nth-child(3) { top: 45%; right: -4%; width: 39px; --brand-delay: -1.4s; }
+.shipping-flyer-brands li:nth-child(4) { bottom: 1%; left: 0; --brand-tilt: 5deg; --brand-delay: -2s; }
+.shipping-flyer-brands li:nth-child(5) { bottom: -6%; right: 2%; --brand-delay: -.4s; }
+@keyframes flyer-brand-drift { to { transform: translateY(-7px); } }
+
+@media (max-width: 580px) {
+  .shipping-flyer-layout {
+    min-height: 0;
+    grid-template: "title" auto "art" auto "action" auto / minmax(0, 1fr);
+    padding: 26px 20px 22px;
+    gap: 13px;
+    text-align: center;
+  }
+  .shipping-flyer h2 { padding-inline: 20px; font-size: clamp(1.55rem, 6vw, 2.15rem); }
+  .shipping-flyer-art { position: relative; isolation: isolate; height: clamp(132px, 43vw, 220px); }
+  .shipping-flyer-photo { object-position: 100% center; border-radius: 12px; }
+  .shipping-flyer-layout::after { content: none; }
+  .shipping-flyer-brands { inset: 7% 8% 11%; }
+  .shipping-flyer-brands li { width: 56px; height: 25px; padding: 4px; }
+  .shipping-flyer-brands li:nth-child(3) { width: 27px; }
+  .shipping-flyer-brands img { height: 15px; }
+  .shipping-flyer-action { justify-self: center; margin-top: 0; }
+  .shipping-flyer-dismiss { top: 6px; right: 6px; }
+  .shipping-flyer-dismiss button { width: 36px; height: 36px; }
+}
