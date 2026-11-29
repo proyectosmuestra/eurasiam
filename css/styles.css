@@ -420,3 +420,34 @@ body[data-page="express"] :is(.store-section, .detail-section, .express-why) { p
   .express-quote-banner .photo-callout-content { margin-top: -15px; padding-block: 0 26px; }
   .express-quote-banner { min-height: 0; }
 }
+
+.whatsapp-greeting {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: calc(100% + 13px);
+  width: max-content;
+  max-width: calc(100vw - 100px);
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: #fff;
+  color: #123e2c;
+  font-size: .83rem;
+  font-weight: 700;
+  line-height: 1.3;
+  box-shadow: 0 6px 22px #05281f38;
+  opacity: 0;
+  transform: translate(6px, -50%);
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+}
+.whatsapp-greeting::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 4px);
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  transform: rotate(45deg);
+}
+.whatsapp-greeting.is-visible { opacity: 1; transform: translate(0, -50%); }
