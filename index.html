@@ -9,12 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/campaigns.css">
 </head>
 <body data-page="home">
   <div id="site-header"></div>
   <main>
     <section class="hero hero-home">
-      <img class="hero-bg" src="img/world.webp" alt="" fetchpriority="high">
+      <img class="hero-bg" src="img/world.webp" width="1900" height="810" alt="" fetchpriority="high">
       <div class="hero-shade"></div><div class="hero-content container">
         <span class="eyebrow light">EURASIAM WORLDWIDE · LOGÍSTICA INTERNACIONAL</span>
         <h1>Conectamos el mundo,<br><em>acercamos tus productos.</em></h1>
@@ -28,20 +29,19 @@
 </div></section>
 
 
-    <section class="container usa-grid" id="importa-usa" aria-label="Importaciones desde Estados Unidos">
-      <div class="usa-offer">
-        <img class="usa-products" src="img/products.webp" alt="" loading="lazy" decoding="async">
-        <div class="usa-copy"><span class="capsule">EURASIAM EXPRESS</span>
-          <h2>Importa desde USA</h2>
-          <p>Compra en tus tiendas favoritas de Estados Unidos y coordina la entrega en Perú.</p>
+    <section class="usa-grid campaign-banner" id="importa-usa" aria-labelledby="usa-title">
+      <div class="container usa-layout">
+        <div class="usa-copy">
+          <span class="capsule">EURASIAM EXPRESS</span>
+          <h2 id="usa-title">Importa desde USA.<br><em>Recibe en Perú.</em></h2>
+          <p>Tecnología, moda y tus marcas favoritas. Te acompañamos desde la compra hasta el envío.</p>
           <a class="btn btn-white" href="express.html#compras-usa">Cómo comprar <span aria-hidden="true">↗</span></a>
+          <ul class="usa-points" aria-label="Beneficios">
+            <li>Compra en tiendas de USA</li><li>Envío coordinado a Perú</li>
+          </ul>
         </div>
+        <div class="usa-art"><img src="img/products.webp" alt="Zapatilla, audífonos, cámara y paquetes de compra" loading="lazy" decoding="async"></div>
       </div>
-      <aside class="usa-benefits">
-        <span class="air-motion"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg></span>
-        <h3>Beneficios</h3>
-        <ul><li>Acceso a tiendas de USA</li><li>Proceso acompañado</li><li>Envío coordinado a Perú</li></ul>
-      </aside>
     </section>
 
     <section class="intro-section section-pad">
@@ -65,16 +65,13 @@
       </div>
     </section>
 
-    <section class="split-feature section-pad">
-      <div class="container split-panel">
-        <div class="split-copy"><span class="capsule">NUESTROS SERVICIOS</span>
-        <h2>Logística internacional y compras sin fronteras.</h2>
+    <section class="split-feature campaign-banner" aria-labelledby="solutions-title">
+      <img class="campaign-photo" src="img/solutions.webp" alt="" loading="lazy" decoding="async">
+      <div class="container campaign-content">
+        <span class="capsule">NUESTROS SERVICIOS</span>
+        <h2 id="solutions-title">Logística internacional<br><em>sin fronteras.</em></h2>
         <p>Coordinamos transporte, courier y almacenamiento para conectar tu operación con nuevos mercados.</p>
-        <a class="btn btn-primary" href="#empresas">Conocer servicios <span aria-hidden="true">↗</span></a></div>
-        <div class="split-art">
-          <img class="split-main" src="img/world.webp" alt="" loading="lazy" decoding="async">
-          <div class="split-mosaic"><img class="split-top" src="img/freight.webp" alt="" loading="lazy" decoding="async"><img class="split-bottom" src="img/warehouse.webp" alt="" loading="lazy" decoding="async"></div>
-        </div>
+        <a class="btn btn-white" href="#empresas">Conocer servicios <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -86,14 +83,22 @@
     </section>
 
 
-    <section class="container express-promo" aria-labelledby="express-promo-title">
-      <div class="promo-copy"><span class="capsule">EURASIAM EXPRESS</span>
-        <h2 id="express-promo-title">Compra en USA,<br>recibe en Perú.</h2>
-        <p>Tus marcas favoritas, más cerca de ti.</p>
-        <a class="btn btn-white" href="express.html#compras-usa">Explorar tiendas <span aria-hidden="true">↗</span></a>
+    <section class="express-promo campaign-banner" aria-labelledby="express-promo-title">
+      <div class="container promo-layout">
+        <div class="promo-copy">
+          <span class="capsule">EURASIAM EXPRESS</span>
+          <h2 id="express-promo-title">Compra en USA,<br><em>recibe en Perú.</em></h2>
+          <p>Encuentra tus favoritos y coordina el envío con EURASIAM Express.</p>
+          <a class="btn btn-white" href="express.html#compras-usa">Explorar tiendas <span aria-hidden="true">↗</span></a>
+        </div>
+        <img class="promo-person" src="img/promo.webp" alt="" loading="lazy" decoding="async">
+        <ul class="shop-marks" aria-label="Tiendas en Estados Unidos">
+          <li class="shop-amazon">amazon</li>
+          <li class="shop-ebay" aria-label="eBay"><span aria-hidden="true">e</span><span aria-hidden="true">b</span><span aria-hidden="true">a</span><span aria-hidden="true">y</span></li>
+          <li class="shop-apple"><span aria-hidden="true" class="apple-mark"></span>Apple</li>
+          <li class="shop-walmart">Walmart <span aria-hidden="true">✳</span></li>
+        </ul>
       </div>
-      <img class="promo-person" src="img/promo.webp" alt="" loading="lazy" decoding="async">
-      <div class="promo-stores" aria-hidden="true"><span>Amazon</span><span>Walmart</span><span>SEPHORA</span></div>
     </section>
 
     <section class="about-values section-pad" id="nosotros"><div class="container about-grid">
@@ -101,7 +106,18 @@
       <div class="purpose-stack"><article><span>PROPÓSITO</span><h3>Facilitar el movimiento de mercancías y conectar mercados.</h3><p>Una propuesta construida desde la experiencia logística, el servicio y la coordinación integral.</p></article><article><span>VISIÓN DE TRABAJO</span><h3>Crecer con soluciones eficientes, seguras y sostenibles.</h3><p>Trabajamos en red, con atención local, tecnología y mejora continua.</p></article></div>
     </div><div class="container value-pills"><span>Soluciones</span><span>Familia</span><span>Seguridad</span><span>Crecimiento</span><span>Metodología Just in Time</span></div></section>
 
-    <section class="contact-band section-pad" id="contacto"><div class="container contact-band-inner"><div><span class="eyebrow light">¿LISTO PARA EMPEZAR?</span><h2>Hablemos de tu próximo movimiento.</h2><p>Cuéntanos qué necesitas y nuestro equipo podrá orientarte.</p></div><a class="btn btn-white" href="https://wa.me/51937148353?text=Hola%20EURASIAM%2C%20deseo%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener">Contactar por WhatsApp ↗</a></div></section>
+    <section class="campaign-banner campaign-contact" id="contacto" aria-labelledby="contact-title">
+      <img class="campaign-photo" src="img/contact.webp" alt="" loading="lazy" decoding="async">
+      <div class="container campaign-content">
+        <span class="capsule">ASESORÍA LOGÍSTICA</span>
+        <h2 id="contact-title">Tu próximo envío<br><em>empieza aquí.</em></h2>
+        <p>Cuéntanos qué necesitas mover y te orientamos sobre el servicio adecuado para tu operación.</p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="https://wa.me/51937148353?text=Hola%20EURASIAM%2C%20deseo%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener">Contactar por WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-glass" href="#solicitud">Solicitar cotización</a>
+        </div>
+      </div>
+    </section>
     <section class="section-pad quote-section home-quote" id="solicitud"><div class="container quote-grid"><div><span class="eyebrow">CONTACTO · EURASIAM</span><h2>Cuéntanos qué necesitas mover.</h2><p class="lead">Déjanos tus datos y el equipo de EURASIAM podrá orientarte. Al enviar, se abrirá WhatsApp con tu solicitud preparada.</p><div class="contact-mini"><span>WHATSAPP</span><strong>+51 937 148 353</strong><span>CORREO</span><strong>ealva@eurasiamworld.com</strong></div></div><form class="quote-form" data-quote-form><label>Nombre completo<input name="nombre" required placeholder="Tu nombre"></label><label>Empresa <span class="optional">(opcional)</span><input name="empresa" placeholder="Nombre de tu empresa"></label><div class="form-row"><label>Correo electrónico<input type="email" name="correo" required placeholder="nombre@empresa.com"></label><label>Teléfono<input name="telefono" placeholder="+51 ..."></label></div><label>¿Qué área te interesa?<select name="servicio" required><option value="">Selecciona una opción</option><option>Freight Forwarder</option><option>Express</option><option>Warehouse</option><option>Necesito asesoría</option></select></label><label>Mensaje<textarea name="mensaje" rows="4" required placeholder="Cuéntanos brevemente qué necesitas..."></textarea></label><button class="btn btn-primary btn-submit" type="submit">Enviar solicitud por WhatsApp ↗</button><p class="form-note">Al continuar, se abrirá WhatsApp para que confirmes el envío.</p></form></div></section>
   </main>
   <div id="site-footer"></div>

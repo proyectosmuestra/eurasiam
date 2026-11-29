@@ -8,9 +8,10 @@ Proyecto multipágina estático preparado para publicar en GitHub o en un hostin
 - `express.html`: página independiente Express.
 - `warehouse.html`: página independiente Warehouse.
 - `css/styles.css`: estilos responsive, componentes y animaciones.
+- `css/campaigns.css`: portada y banners promocionales del inicio.
 - `js/app.js`: navegación, footer, animaciones al hacer scroll y formulario.
 - `datos/site-data.js`: datos de contacto, teléfono y redes.
-- `img/`: logotipos, favicon y seis imágenes WebP para portadas y banners.
+- `img/`: logotipos, favicon y ocho imágenes WebP para portadas y banners.
 
 ## Publicación
 Sube todo el contenido de esta carpeta al directorio público del hosting (por ejemplo `public_html`) o a la raíz de un repositorio GitHub Pages. Mantén la estructura de carpetas.
