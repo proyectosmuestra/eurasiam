@@ -11,7 +11,7 @@ Proyecto multipágina estático preparado para publicar en GitHub o en un hostin
 - `css/campaigns.css`: portada y banners promocionales del inicio.
 - `js/app.js`: navegación, footer, animaciones al hacer scroll y formulario.
 - `datos/site-data.js`: datos de contacto, teléfono y redes.
-- `img/`: logotipos, favicon y ocho imágenes WebP para portadas y banners.
+- `img/`: logotipos, favicon y imágenes WebP y logotipos de tiendas en SVG para portadas y banners.
 
 ## Publicación
 Sube todo el contenido de esta carpeta al directorio público del hosting (por ejemplo `public_html`) o a la raíz de un repositorio GitHub Pages. Mantén la estructura de carpetas.
@@ -36,3 +36,5 @@ El contenido de Freight Forwarder incorpora servicios indicados en el material c
 - El formulario prepara la solicitud y abre WhatsApp al número principal configurado. No almacena datos en una base de datos.
 - Las portadas y los banners usan imágenes ilustrativas generadas para el sitio y guardadas localmente en `img/`. Puedes abrir `index.html` para revisar la web antes de publicarla.
 - El contenido de propósito y visión es una redacción propuesta basada en los pilares corporativos compartidos; validar el texto institucional antes de publicarlo.
+
+Los logotipos de las tiendas se guardan localmente en `img/brands/`. Fuentes: Amazon 2024.svg, Apple Logo.svg, EBay logo.svg, Walmart logo (2025).svg y Sephora logo.svg, de Wikimedia Commons.
