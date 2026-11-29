@@ -1,0 +1,50 @@
+@media (max-width: 680px) {
+  body { text-align: center; }
+
+  main :is(h1, h2, h3, p),
+  .section-heading,
+  .footer-brand p {
+    margin-inline: auto;
+  }
+
+  .hero-actions,
+  .value-pills,
+  .mini-brand,
+  .text-link,
+  .usa-points {
+    justify-content: center;
+  }
+  .text-link { gap: 9px; }
+  .eyebrow { justify-content: center; text-wrap: balance; }
+  .hero-home h1 span { white-space: normal; }
+
+  .intro-grid .lead {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .contact-band-inner,
+  .footer-main > div:not(:first-child),
+  .footer-bottom {
+    align-items: center;
+  }
+  .footer-brand .logo-lockup { justify-content: center; }
+  .footer-brand .brand-logo { object-position: center; }
+
+  .express-steps > div { grid-template-columns: minmax(0, 1fr); justify-items: center; row-gap: 5px; }
+  .express-steps span { grid-row: auto; margin-bottom: 3px; }
+
+  .quote-form label { text-align: center; }
+  .quote-form :is(input, textarea, select) { text-align: center; text-align-last: center; }
+  .quote-form-heading { justify-content: center; }
+  .home-quote .contact-mini {
+    margin-inline: auto;
+    padding-inline: 14px;
+    border-left: 0;
+    border-top: 2px solid #18ac6a;
+  }
+  .service-banner-list li,
+  .shipping-flyer {
+    text-align: center;
+  }
+}
