@@ -179,3 +179,53 @@
   box-shadow: 0 0 0 2px #14ab6244;
 }
 .campaign-contact .campaign-content { animation: heading-in .6s both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
+
+/* Keep the full-width artwork and center the content on the site grid. */
+.usa-grid, .express-promo { grid-template-columns: minmax(0, 1fr); }
+.usa-grid > .usa-layout, .express-promo > .promo-layout {
+  padding-block: 0;
+}
+.promo-copy .shop-marks { margin: 24px 0 0; }
+@media (max-width: 680px) {
+  :is(.usa-copy, .promo-copy) h2 { font-size: clamp(1.58rem, 5.8vw, 2.45rem); }
+  .promo-copy .shop-marks { margin-top: 18px; }
+}
+
+.home-quote {
+  background: radial-gradient(ellipse at 5% 85%, #e0f6e8, transparent 49%), #f4faf7;
+}
+.home-quote .quote-grid { align-items: center; }
+.home-quote .quote-form {
+  background: #fff;
+  border-color: #d7ebe0;
+  box-shadow: 0 22px 55px #16483515;
+}
+.quote-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 17px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid #e3efe8;
+}
+.quote-form-heading h3 { margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.45rem); }
+.quote-form-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  color: #087749;
+  background: #ddf6e8;
+}
+.quote-form-icon svg { width: 22px; height: 22px; }
+.home-quote .contact-mini {
+  width: fit-content;
+  border-left: 3px solid #18ac6a;
+  padding: 3px 0 12px 18px;
+}
+.home-quote .contact-mini a { font-weight: 800; overflow-wrap: anywhere; }
+.home-quote .contact-mini a:hover { color: #086b41; text-decoration: underline; }
+.home-quote .quote-form :is(input, select, textarea):hover { border-color: #92bda7; }
+.home-quote .form-note { color: #526962; }

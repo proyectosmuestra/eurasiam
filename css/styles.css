@@ -361,3 +361,31 @@ body[data-page="express"] :is(.store-section, .detail-section, .express-why) { p
   .store-logo-list { flex-wrap: wrap; justify-content: center; width: 100%; }
   .store-logo-list[aria-hidden] { display: none; }
 }
+
+.whatsapp-float {
+  position: fixed;
+  z-index: 49;
+  right: max(22px, calc(env(safe-area-inset-right) + 12px));
+  bottom: max(22px, calc(env(safe-area-inset-bottom) + 12px));
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #067a47;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 7px 22px #05281f40;
+  transition: transform .2s, background .2s;
+}
+.whatsapp-float svg { width: 31px; height: 31px; }
+.whatsapp-float:hover { background: #05633b; transform: translateY(-3px); }
+@media (max-width: 680px) {
+  .whatsapp-float {
+    bottom: max(14px, calc(env(safe-area-inset-bottom) + 8px));
+    right: max(12px, calc(env(safe-area-inset-right) + 8px));
+    width: 49px;
+    height: 49px;
+  }
+  .whatsapp-float svg { width: 26px; height: 26px; }
+}
