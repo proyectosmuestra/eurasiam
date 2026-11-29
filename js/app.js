@@ -33,6 +33,15 @@
     whatsapp.setAttribute("aria-label", "Chatear con EURASIAM por WhatsApp");
     whatsapp.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.84 9.84 0 0 0-8.5 14.82L2.15 22l5.3-1.38a9.88 9.88 0 0 0 4.58 1.16h.01A9.89 9.89 0 0 0 12.04 2Zm0 18.11a8.21 8.21 0 0 1-4.18-1.14l-.3-.17-3.14.82.84-3.05-.2-.32a8.22 8.22 0 1 1 6.98 3.86Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.79.97-.14.16-.29.18-.53.06-.25-.13-1.05-.39-2-1.24a7.56 7.56 0 0 1-1.37-1.71c-.14-.24-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.47c-.16 0-.43.06-.66.31-.22.25-.86.84-.86 2.06s.88 2.39 1 2.56c.13.16 1.73 2.63 4.19 3.69.58.25 1.04.4 1.39.51.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.23-.17-.47-.3Z"/></svg>`;
     document.body.append(whatsapp);
+
+    const greeting = document.createElement("span");
+    greeting.className = "whatsapp-greeting";
+    greeting.textContent = "¿Quieres más información?";
+    greeting.setAttribute("aria-hidden", "true");
+    whatsapp.append(greeting);
+
+    window.setTimeout(() => greeting.classList.add("is-visible"), 900);
+    window.setTimeout(() => greeting.remove(), 6500);
   }
   const toggle = document.querySelector(".menu-toggle");
   const navEl = document.querySelector(".main-nav");
