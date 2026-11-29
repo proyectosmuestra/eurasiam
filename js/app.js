@@ -33,7 +33,9 @@
     const text = `Hola EURASIAM, deseo solicitar información/cotización.%0A%0ASubmarca: ${encodeURIComponent(cfg.pages?.[page]?.name || "EURASIAM")}%0ANombre: ${encodeURIComponent(d.nombre)}%0AEmpresa: ${encodeURIComponent(d.empresa || "No indicado")}%0ACorreo: ${encodeURIComponent(d.correo)}%0ATeléfono: ${encodeURIComponent(d.telefono || "No indicado")}%0AServicio: ${encodeURIComponent(d.servicio)}%0ADetalle: ${encodeURIComponent(d.mensaje)}`;
     window.open(`https://wa.me/${cfg.phone}?text=${text}`, "_blank", "noopener");
   }));
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); } }), {threshold:.12});
-  document.querySelectorAll(".brand-card,.service-card,.value-item,.detail-card,.section-heading,.split-panel,.quote-form,.pillar-card,.why-grid article,.store-logo,.purpose-stack article").forEach(el => { el.classList.add("reveal"); observer.observe(el); });
-  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const target = document.querySelector(a.getAttribute("href")); if(target){e.preventDefault();target.scrollIntoView({behavior:"smooth",block:"start"});} }));
+  document.querySelectorAll(".brand-card,.service-card,.value-item,.detail-card,.section-heading,.split-panel,.quote-form,.usa-grid,.operation-grid,.promo-copy,.pillar-card,.why-grid article,.store-logo,.purpose-stack article").forEach(el => { el.classList.add("reveal"); observer.observe(el); });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const target = document.querySelector(a.getAttribute("href")); if(target){e.preventDefault();target.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",block:"start"});} }));
 })();
