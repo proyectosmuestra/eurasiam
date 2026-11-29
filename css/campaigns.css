@@ -278,7 +278,7 @@
 }
 .service-banner-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   margin: 0;
   padding: 20px 0;
   list-style: none;
@@ -298,19 +298,36 @@
 .service-banner-repeat { display: none; }
 
 @media (max-width: 680px) {
-  .service-banner-list { padding-block: 15px; }
+  .service-banner-list { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 15px; }
   .service-banner-list li { padding-inline: 8px; font-size: .82rem; }
   .service-banner-list small { font-size: .7rem; }
 }
-@media (max-width: 680px) and (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) {
   .service-banner-track {
     display: flex;
-    width: max-content;
-    animation: service-banner-slide 17s linear infinite;
+    width: 200%;
+    animation: service-banner-slide 33s linear infinite;
   }
-  .service-banner-list { grid-template-columns: repeat(3, max(124px, calc((100vw - 34px) / 3))); }
+  .service-banner-list { flex: 0 0 50%; grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .service-banner-repeat { display: grid; }
   .service-banner-list li:first-child { border-left: 1px solid #c2f6de55; }
   .service-banner:is(:hover, :focus) .service-banner-track { animation-play-state: paused; }
   @keyframes service-banner-slide { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+}
+
+@media (max-width: 680px) and (prefers-reduced-motion: no-preference) {
+  .service-banner-track { width: max-content; }
+  .service-banner-list { flex: none; grid-template-columns: repeat(6, max(130px, calc((100vw - 34px) / 2.7))); }
+}
+
+.hero-home h1 {
+  font-size: clamp(2.05rem, 4.25vw, 4.65rem);
+  line-height: 1.04;
+}
+.hero-home h1 span { display: block; white-space: nowrap; }
+.hero-home .hero-content { padding-block: clamp(38px, 4.6vw, 86px) clamp(57px, 5.35vw, 100px); }
+.pillar-strip + .intro-section { padding-top: clamp(48px, 5.2vw, 76px); }
+@media (max-width: 680px) {
+  .hero-home h1 { font-size: clamp(1.63rem, 7.5vw, 3.12rem); }
+  .hero-home .hero-content { padding-block: 0 50px; }
 }
