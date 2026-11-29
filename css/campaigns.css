@@ -131,3 +131,51 @@
 @media (min-width: 681px) {
   .campaign-contact { display: grid; align-items: center; min-height: clamp(420px, 30vw, 600px); }
 }
+
+.usa-grid, .express-promo { display: grid; align-items: center; }
+.usa-layout, .promo-layout { display: block; }
+.usa-grid::after, .express-promo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #052c20bd 0%, #052c20a3 30%, #052c2033 57%, transparent 73%);
+}
+.usa-grid .campaign-photo, .express-promo .campaign-photo { object-position: 64% 48%; }
+.usa-copy, .promo-copy { max-width: 590px; padding: clamp(30px, 3.7vw, 59px) 0; }
+.usa-copy h2, .promo-copy h2 { font-size: clamp(1.75rem, 4.05vw, 4.15rem); text-wrap: initial; }
+.usa-copy h2 span, .usa-copy h2 em, .promo-copy h2 span, .promo-copy h2 em { display: block; white-space: nowrap; }
+.usa-points { border: 0; margin-top: 3px; gap: 9px 20px; }
+.shop-marks { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 clamp(24px, 3vw, 50px); max-width: 510px; }
+.shop-marks li { width: 76px; min-height: 36px; padding: 6px 8px; background: #fffffff5; }
+.shop-marks img { display: block; width: 100%; height: 20px; object-fit: contain; }
+.shop-marks li:has(img[alt="Apple"]) img { height: 20px; }
+
+.campaign-contact .campaign-photo { object-position: center top; }
+.campaign-contact::after { background: linear-gradient(90deg, #062c26f0 0%, #062c26e0 23%, #062c2677 50%, transparent 75%); }
+.campaign-contact .hero-actions a { transition: transform .25s, box-shadow .25s, background .25s; }
+.campaign-contact .hero-actions a:hover { box-shadow: 0 8px 28px #090e0973; }
+
+@media (max-width: 680px) {
+  .usa-grid, .express-promo { display: flex; flex-direction: column; align-items: stretch; }
+  .usa-grid .campaign-photo, .express-promo .campaign-photo { z-index: auto; aspect-ratio: 16 / 8; object-position: right center; }
+  .usa-grid::after, .express-promo::after { content: none; }
+  .usa-copy, .promo-copy { padding-block: 23px 25px; }
+  .usa-points { padding-top: 12px; }
+  .shop-marks { margin-bottom: 24px; }
+}
+
+.campaign-contact .capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.campaign-contact .capsule::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #08764a;
+  box-shadow: 0 0 0 2px #14ab6244;
+}
+.campaign-contact .campaign-content { animation: heading-in .6s both; animation-timeline: view(); animation-range: entry 0% cover 30%; }

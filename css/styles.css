@@ -292,3 +292,72 @@ img.photo-callout-bg { position: absolute; inset: 0; object-position: 70% center
   .nav-wrap .btn-nav { white-space: nowrap; gap: 7px; }
   .menu-toggle { flex: none; }
 }
+
+/* Freight Forwarder and Express refinements */
+.portfolio-freight .hero-bg { width: 100%; object-position: right center; }
+.portfolio-freight .hero-shade {
+  width: 100%;
+  clip-path: none;
+  background: linear-gradient(90deg, #071f20ed 0%, #071f20e6 21%, #071f20a0 39%, #071f2044 54%, transparent 70%);
+}
+.portfolio-freight .hero-angle { display: none; }
+.portfolio-freight h1 { font-size: clamp(2rem, 4.3vw, 4.65rem); max-width: min(58%, 680px); text-wrap: initial; }
+.portfolio-freight h1 em { display: block; }
+.portfolio-express .hero-bg { width: 100%; object-position: 66% 39%; }
+.portfolio-express .hero-shade { background: linear-gradient(90deg, #f8f7ef 0%, #f8f7eff0 29%, #f8f7efb0 44%, #f8f7ef25 62%, transparent 75%); }
+.portfolio-express .hero-angle { display: none; }
+.portfolio-express h1 { font-size: clamp(2.4rem, 5vw, 4.8rem); }
+.express-notice {
+  position: absolute;
+  z-index: 3;
+  top: 30%;
+  right: 8%;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: .86rem;
+  font-weight: 800;
+  padding: 9px 13px;
+  background: #fff;
+  color: #104a34;
+  border-radius: 12px;
+  box-shadow: 0 7px 24px #091b1533;
+  animation: notice-in .7s .22s both;
+}
+.express-notice span { border-radius: 50%; padding: 0 6px; color: #086943; background: #daf8e7; }
+@keyframes notice-in {
+  from { opacity: 0; transform: translate(-12px, 10px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+body[data-page="express"] :is(.store-section, .detail-section, .express-why) { padding-block: clamp(32px, 4vw, 62px); }
+.store-marquee { overflow: hidden; border-block: 1px solid #dceae1; padding: 12px 0; }
+.store-track { display: flex; width: max-content; animation: logo-travel 27s linear infinite; }
+.store-marquee:is(:hover, :focus-within) .store-track { animation-play-state: paused; }
+@keyframes logo-travel { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.store-logo-list { display: flex; margin: 0; padding: 0; list-style: none; }
+.store-logo-list li { width: clamp(142px, 20vw, 245px); padding-inline: 8px; display: flex; justify-content: center; align-items: center; min-height: 70px; }
+.store-logo-list img { display: block; width: min(64%, 112px); height: 38px; object-fit: contain; }
+.store-logo-list img[alt="Apple"] { width: 34px; }
+.express-process { margin-top: 26px; padding: clamp(15px, 2vw, 26px); background: #edf7f1; border: 1px solid #dceae1; border-radius: 18px; }
+.express-process h3 { margin-bottom: 12px; }
+.express-process .express-steps { margin-top: 0; }
+.express-quote-banner { isolation: isolate; min-height: 420px; }
+.express-quote-banner .photo-callout-bg { opacity: 1; object-position: 66% 24%; }
+.express-quote-banner::after { background: linear-gradient(90deg, #051f19f2 0%, #051f19df 28%, #051f1977 48%, transparent 70%); }
+.express-quote-banner .photo-callout-content h2 { max-width: 610px; }
+
+@media (max-width: 680px) {
+  .portfolio-freight h1 { max-width: none; font-size: clamp(1.9rem, 8vw, 3.2rem); }
+  .portfolio-express h1 { font-size: clamp(2rem, 8vw, 3.2rem); }
+  .portfolio-express .hero-bg { object-position: 74% 36%; }
+  .express-notice { top: 22px; right: 17px; font-size: .72rem; padding: 6px 9px; }
+  .express-quote-banner { display: flex; flex-direction: column; align-items: stretch; }
+  .express-quote-banner .photo-callout-bg { position: static; height: clamp(180px, 48vw, 300px); }
+  .express-quote-banner::after { content: none; }
+  .express-quote-banner .photo-callout-content { padding-block: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .store-track { animation: none !important; width: 100%; }
+  .store-logo-list { flex-wrap: wrap; justify-content: center; width: 100%; }
+  .store-logo-list[aria-hidden] { display: none; }
+}
